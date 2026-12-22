@@ -1,6 +1,6 @@
 {
 	"name": "pi-roam-magpie",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Magpie gateway model provider for Pi Roam, with a dynamic model catalog and vault-backed API-key sign-in.",
 	"license": "MIT",
 	"repository": {

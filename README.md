@@ -22,6 +22,10 @@ Open a place's **Settings → + New → Model provider → Magpie** and enter:
 
 Finish signing in and choose **Make**. The plugin fetches `GET <gateway>/v1/models`, after which the models appear in Pi Roam's model picker. The provider's Settings face offers manual catalog refreshes, sign-in again, connection editing, and Pi Roam's native prompt-cache settings.
 
+## Internationalization
+
+The provider interface includes English (`en`) and Simplified Chinese (`zh-CN` and `zh-Hans`) translations. English is the default fallback. API identifiers, model IDs, and the Magpie brand name remain untranslated.
+
 ## Behavior and security
 
 - The API key travels through Pi Auth and is stored in Pi's Secrets Vault. It never enters model definitions, page state, or ordinary configuration.

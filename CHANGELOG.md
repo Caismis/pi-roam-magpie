@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1]
+
+- Add Simplified Chinese (`zh-CN` and `zh-Hans`) translations for the provider Make flow, Settings, statuses and error messages, with English as the default fallback.
+
 ## [0.1.0]
 
 - Add Magpie to Pi Roam's model-provider Make flow with gateway URL, API and API-key fields.
