@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "magpie.roam",
+	"version": "0.1.0",
+	"title": "Magpie",
+	"description": "Add a Magpie gateway as a Pi Roam model provider, with a dynamic model catalog and secure API-key sign-in.",
+	"icon": "key",
+	"requires": ["pi.providers", "pi.auth", "pi.secrets"]
+}
