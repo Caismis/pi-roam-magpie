@@ -1,16 +1,16 @@
 # Magpie
 
-`@x-magpie/pi-roam`
+`pi-roam-magpie`
 
 A native [Pi Roam](https://pi.dev/) model provider for a [Magpie](https://github.com/StrayDragon/x-magpie) gateway. It reuses `@x-magpie/core` for catalog fetching and tolerant parsing while using Pi Roam's own model picker, credential vault, streaming implementations, and prompt-cache settings.
 
 ## Install
 
 ```sh
-pi-roam plugin install npm:@x-magpie/pi-roam
+pi-roam plugin install npm:pi-roam-magpie
 ```
 
-Alternatively, open **Plugins → Add plugin** in Pi Roam and enter `npm:@x-magpie/pi-roam`.
+Alternatively, open **Plugins → Add plugin** in Pi Roam and enter `npm:pi-roam-magpie`.
 
 ## Add a Magpie provider
 
